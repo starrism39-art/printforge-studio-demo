@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CR80 Employee ID Card Maker with 9-Up A4 Print Imposition &amp; Crop Marks | PrintForge Studio</title>
+  <meta name="description" content="Create standard 54 × 86 mm CR80 employee, campus, and visitor access cards from HR Excel spreadsheets with automatic 3×3 A4 imposition, 0.25pt trim guides, and scannable access QR codes." />
+  <meta name="keywords" content="cr80 id card generator, employee badge maker excel, 9 up a4 id card imposition, offline staff id card pdf, pvc card layout tool" />
+  <link rel="canonical" href="https://starrism39-art.github.io/printforge-studio-demo/cr80-id-card-a4-imposition/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CR80 Employee ID Card Maker with 9-Up A4 Print Imposition &amp; Crop Marks" />
+  <meta property="og:description" content="Create standard 54 × 86 mm CR80 employee, campus, and visitor access cards from HR Excel spreadsheets with automatic 3×3 A4 imposition, 0.25pt trim guides, and scannable access QR codes." />
+  <meta property="og:url" content="https://starrism39-art.github.io/printforge-studio-demo/cr80-id-card-a4-imposition/" />
+  <meta property="og:image" content="https://starrism39-art.github.io/printforge-studio-demo/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CR80 Employee ID Card Maker with 9-Up A4 Print Imposition &amp; Crop Marks" />
+  <meta name="twitter:description" content="Create standard 54 × 86 mm CR80 employee, campus, and visitor access cards from HR Excel spreadsheets with automatic 3×3 A4 imposition, 0.25pt trim guides, and scannable access QR codes." />
+  <meta name="twitter:image" content="https://starrism39-art.github.io/printforge-studio-demo/og-cover.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PrintForge Studio — CR80 Staff ID Card Designer — 9 Cards per A4 Sheet in One Click","applicationCategory":"DesignApplication","operatingSystem":"Web Browser","url":"https://starrism39-art.github.io/printforge-studio-demo/cr80-id-card-a4-imposition/","downloadUrl":"https://microsoftedge.microsoft.com/addons/detail/bblbdemfclfhhfmlfmbfbofmeijgipap","offers":{"@type":"Offer","price":"29.00","priceCurrency":"USD","url":"https://starrism.gumroad.com/l/printforge-studio"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many CR80 ID cards fit on one A4 sheet?","acceptedAnswer":{"@type":"Answer","text":"With 2 mm bleed, 6 mm page margin, and 4 mm gap, PrintForge Studio symmetrically imposes 3 columns × 3 rows (9 CR80 cards per A4 page) with hairline corner crop marks for accurate cutting."}},{"@type":"Question","name":"Is it safe for confidential HR employee rosters?","acceptedAnswer":{"@type":"Answer","text":"100%. Every calculation, QR code, and PDF page is generated locally in your browser with zero backend servers or external API calls."}}]}</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      background: #efeee9;
+      color: #141413;
+      line-height: 1.6;
+      background-image: radial-gradient(rgba(20, 20, 19, 0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .top-accent { height: 5px; background: #d9381e; }
+    header {
+      background: #fafaf7;
+      border-bottom: 1px solid #d8d5cc;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #141413; font-weight: 700; font-size: 15px; }
+    .logo { width: 28px; height: 28px; background: #d9381e; color: #fff; border-radius: 4px; display: grid; place-items: center; font-family: monospace; font-size: 13px; }
+    .nav-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 6px;
+      font-size: 13.5px; font-weight: 600; text-decoration: none; border: 1px solid #d8d5cc;
+      background: #fff; color: #141413;
+    }
+    .btn:hover { border-color: #141413; }
+    .btn.primary { background: #d9381e; border-color: #d9381e; color: #fff; }
+    .btn.primary:hover { background: #b82d16; }
+    main { max-width: 1040px; margin: 0 auto; padding: 48px 24px 72px; }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #d9381e; font-weight: 700;
+    }
+    h1 { font-size: clamp(28px, 4vw, 42px); line-height: 1.15; letter-spacing: -0.02em; margin: 12px 0 16px; }
+    .subtitle { font-size: 17px; color: #525049; max-width: 780px; margin-bottom: 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .spec-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+    .spec-chip {
+      font-family: ui-monospace, Consolas, monospace; font-size: 12px;
+      background: #fafaf7; border: 1px solid #d8d5cc; padding: 5px 10px; border-radius: 4px; color: #141413;
+    }
+    .preview-card {
+      background: #fff; border: 1px solid #d8d5cc; border-radius: 8px; padding: 12px;
+      box-shadow: 0 20px 44px rgba(20, 20, 19, 0.1); margin-bottom: 48px;
+    }
+    .preview-card img { width: 100%; height: auto; display: block; border-radius: 4px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-bottom: 48px; }
+    .card { background: #fafaf7; border: 1px solid #d8d5cc; border-radius: 8px; padding: 20px; }
+    .card h2 { font-size: 16px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #525049; }
+    .faq-section h2 { font-size: 22px; margin-bottom: 18px; }
+    .faq-item { background: #fafaf7; border: 1px solid #d8d5cc; border-radius: 8px; padding: 18px 20px; margin-bottom: 12px; }
+    .faq-item h3 { font-size: 15.5px; margin-bottom: 6px; }
+    .faq-item p { font-size: 14px; color: #525049; }
+    .more-tools { margin-top: 48px; padding-top: 28px; border-top: 1px solid #d8d5cc; }
+    .more-tools h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; color: #848076; margin-bottom: 14px; }
+    .pill-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill-link {
+      font-size: 13px; text-decoration: none; color: #141413; background: #fafaf7;
+      border: 1px solid #d8d5cc; padding: 7px 12px; border-radius: 6px;
+    }
+    .pill-link:hover { border-color: #d9381e; color: #d9381e; }
+    footer { text-align: center; padding: 24px; font-size: 12.5px; color: #848076; border-top: 1px solid #d8d5cc; background: #fafaf7; }
+  </style>
+</head>
+<body>
+  <div class="top-accent"></div>
+  <header>
+    <a class="brand" href="../">
+      <span class="logo">PF</span>
+      <span>PrintForge Studio</span>
+    </a>
+    <nav class="nav-actions">
+      <a class="btn" href="../?template=staff-id-cr80&lang=zh">中文版打开</a>
+      <a class="btn" href="https://starrism.gumroad.com/l/printforge-studio" target="_blank" rel="noopener noreferrer">Get Full Source &amp; Offline ($29)</a>
+      <a class="btn primary" href="../?template=staff-id-cr80&lang=en">Launch This Template Free →</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="kicker">300DPI VECTOR PRINT ENGINE · 100% OFFLINE IN BROWSER</div>
+    <h1>CR80 Staff ID Card Designer — 9 Cards per A4 Sheet in One Click</h1>
+    <p class="subtitle">Create standard 54 × 86 mm CR80 employee, campus, and visitor access cards from HR Excel spreadsheets with automatic 3×3 A4 imposition, 0.25pt trim guides, and scannable access QR codes.</p>
+
+    <div class="cta-row">
+      <a class="btn primary" href="../?template=staff-id-cr80&lang=en">Try Free (Export First 5 Records, Zero Watermark) →</a>
+      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/bblbdemfclfhhfmlfmbfbofmeijgipap" target="_blank" rel="noopener noreferrer" style="border-color:#0078d4;color:#0078d4;">Install Microsoft Edge Extension (Free)</a>
+      <a class="btn" href="https://starrism.gumroad.com/l/printforge-studio" target="_blank" rel="noopener noreferrer">Unlock Unlimited Batch + Offline Kit &amp; Source ($29)</a>
+    </div>
+
+    <div class="spec-row">
+      <span class="spec-chip">54 × 86 mm CR80 Standard</span>
+        <span class="spec-chip">3 × 3 = 9 Cards / A4 Page</span>
+        <span class="spec-chip">Zero HR Data Cloud Upload</span>
+        <span class="spec-chip">Vector Access QR Codes</span>
+        <span class="spec-chip">Custom Company Logo</span>
+    </div>
+
+    <div class="preview-card">
+      <a href="../?template=staff-id-cr80&lang=en">
+        <img src="../og-cover.png" width="1280" height="720" alt="CR80 Staff ID Card Designer — 9 Cards per A4 Sheet in One Click preview in PrintForge Studio" />
+      </a>
+    </div>
+
+    <section class="grid-2">
+      <div class="card">
+        <h2>1. Drop Excel (.xlsx) or CSV</h2>
+        <p>Import spreadsheets directly in the browser with zero server uploads. Click any column variable to bind text, vector QR codes, or Code128 / EAN-13 barcodes.</p>
+      </div>
+      <div class="card">
+        <h2>2. Proof Every Record Live</h2>
+        <p>Scrub through every row in real time on a millimeter-accurate canvas with smart snap guides and Auto-Fit overflow protection for long names.</p>
+      </div>
+      <div class="card">
+        <h2>3. Print-Shop A4 / Letter PDF</h2>
+        <p>Export symmetric multi-up print sheets with 0.25pt hairline crop marks, bleed extension, and PrintScaling: None — or batch 300DPI PNGs in a ZIP.</p>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+      
+      <div class="faq-item">
+        <h3>How many CR80 ID cards fit on one A4 sheet?</h3>
+        <p>With 2 mm bleed, 6 mm page margin, and 4 mm gap, PrintForge Studio symmetrically imposes 3 columns × 3 rows (9 CR80 cards per A4 page) with hairline corner crop marks for accurate cutting.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is it safe for confidential HR employee rosters?</h3>
+        <p>100%. Every calculation, QR code, and PDF page is generated locally in your browser with zero backend servers or external API calls.</p>
+      </div>
+    </section>
+
+    <section class="more-tools">
+      <h2>Explore All 6 Offline Print Templates</h2>
+      <div class="pill-wrap">
+        <a class="pill-link" href="../conference-badge-maker/">Conference Badge Maker</a>
+          <a class="pill-link" href="../certificate-generator-excel/">Bulk Certificate Generator</a>
+          <a class="pill-link" href="../thermal-4x6-shipping-label/">4×6&quot; Thermal Shipping &amp; Warehouse Label Batch Designer</a>
+          <a class="pill-link" href="../event-ticket-barcode-maker/">Event Ticket &amp; Concert Pass Designer</a>
+          <a class="pill-link" href="../retail-hangtag-barcode-generator/">Retail Apparel Hangtag &amp; Product SKU Barcode Label Studio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    PrintForge Studio — Zero-Backend 300DPI Vector Print &amp; Mail-Merge Engine · 100% MIT Dependencies · <a href="https://microsoftedge.microsoft.com/addons/detail/bblbdemfclfhhfmlfmbfbofmeijgipap" target="_blank" rel="noopener noreferrer" style="color:#0078d4">Microsoft Edge Add-ons</a> · <a href="https://starrism.gumroad.com/l/printforge-studio" style="color:#d9381e">Get Commercial Package ($29)</a>
+  </footer>
+</body>
+</html>

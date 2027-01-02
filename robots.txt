@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starrism39-art.github.io/printforge-studio-demo/sitemap.xml
